@@ -58,6 +58,9 @@ function Navbar() {
             <a href="#projects" onClick={toggleMenu} className="font-body text-sm transition-colors hover:text-vermilion">
               Projects
             </a>
+            <a href="#experience" onClick={toggleMenu} className="font-body text-sm transition-colors hover:text-vermilion">
+              Experience
+            </a>
             <a href="#contact" onClick={toggleMenu} className="font-body text-sm transition-colors hover:text-vermilion">
               Contact
             </a>
